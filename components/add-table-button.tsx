@@ -1,7 +1,7 @@
-import { Button, Surface } from "@heroui/react";
 import { observer } from "mobx-react-lite";
-import { cardHeight, cardWidth } from "../utils/constants";
-import { store } from "../store/store";
+import { Button, Surface } from "@heroui/react";
+import { cardHeight, cardWidth } from "@/utils/constants";
+import { store } from "@/store/store";
 
 export const AddTableButton = observer(function AddTableButton() {
   if (!store.isAdmin) return null;

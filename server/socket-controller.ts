@@ -8,7 +8,7 @@ import {
 import { roomService } from "./room-service";
 import { logEvent } from "./log-service";
 import { GameStates } from "./types";
-import { isAdminSocket, getNextTableId } from "../utils/room-helpers";
+import { isAdminSocket, getNextTableId } from "@/utils/room-helpers";
 
 export function registerSocketHandlers(
   io: Server<ClientToServerEvents, ServerToClientEvents>,

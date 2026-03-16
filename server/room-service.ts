@@ -1,4 +1,4 @@
-import { generateCode } from "../utils/code-generator";
+import { generateCode } from "@/utils/code-generator";
 import { GameStates, TRoom, TRoomTable, TUser } from "./types";
 
 class RoomService {
