@@ -8,7 +8,7 @@ import {
   TUser,
 } from "@/server/types";
 import { socket } from "@/lib/socket";
-import { TypedStorage } from "../utils/storage";
+import { TypedStorage } from "@/utils/storage";
 import { usePathname, useRouter } from "next/navigation";
 import { toast } from "@heroui/react";
 
@@ -44,8 +44,6 @@ class Store {
   userName: string | undefined = undefined;
 
   room: TRoom | undefined = undefined;
-
-  // user: TUser | undefined = undefined;
 
   fromPath: string | undefined = undefined;
 
@@ -259,17 +257,12 @@ class Store {
     }
   }
 
-  // public setUser(user: TUser) {
-  //   this.user = user;
-  // }
-
   public leaveRoom() {
     if (this.room === undefined) return;
 
     socket.emit(SocketEvents.LeaveRoom, this.room.roomCode);
 
     this.room = undefined;
-    // this.user = undefined;
     this.chat = this._getChatDefaultState();
 
     this.router?.push("/");
